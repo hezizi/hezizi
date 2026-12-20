@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>Hi, I'm Yuci 👋</b> — a programmer who ships small games and builds things with AI.<br/>
-  <sub>写代码的人，正在做小游戏、iOS App，也在练 AI Agent。</sub>
+  <b>Hi, I'm Yuci 👋</b> — a programmer who ships games and builds things with AI.<br/>
+  <sub>写代码的人，正在做小游戏、iOS App，也在练 AI Agent</sub>
 </p>
 
 <p align="center">
