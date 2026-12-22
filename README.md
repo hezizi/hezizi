@@ -19,10 +19,6 @@
   <img src="./assets/achievements.svg" width="100%" alt="Achievements" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=1a1726&title_color=ffd166&icon_color=ef233c&text_color=ffffff&rank_icon=github" height="165" alt="GitHub stats" />
-</p>
-
 <h3 align="center">💾 SAVE POINTS</h3>
 
 <p align="center">
