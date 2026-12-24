@@ -19,7 +19,7 @@
   <img src="./assets/achievements.svg" width="100%" alt="Achievements" />
 </p>
 
-<h3 align="center">💾 SAVE POINTS</h3>
+<h3 align="center">💾 LINKS</h3>
 
 <p align="center">
   <a href="https://x.com/yucihent"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
