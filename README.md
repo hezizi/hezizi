@@ -19,8 +19,6 @@
   <img src="./assets/achievements.svg" width="100%" alt="Achievements" />
 </p>
 
-<h3 align="center">💾 LINKS</h3>
-
 <p align="center">
   <a href="https://x.com/yucihent"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://rider.yucihent.me/"><img src="https://img.shields.io/badge/撒野摩托-Play_Now-ffd166?style=for-the-badge&logoColor=1a1726" alt="Play 撒野摩托" /></a>
