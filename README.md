@@ -1,6 +1,6 @@
 <div>
-  <p>hi there 👋 I'am Yuci</p>
-  
+  <p>hi there 👋 I'm Yuci</p>
+  <br />
   <p>
     <span>LLMs:&nbsp;&nbsp;&nbsp;</span> &nbsp;
     <img src="./assets/claude-ai-icon.svg" width="25" height="25" alt="Claude" title="Claude" /> &nbsp;
