@@ -1,27 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="PLAYER 1: Yuci — Programmer / Indie Game Dev" />
+  <img src="./assets/terminal.svg" width="100%" alt="whoami → Yuci, a programmer who makes tiny games. Now: riding 撒野摩托 (live), building an iOS app, learning AI agents." />
 </p>
 
 <p align="center">
-  <b>Hi, I'm Yuci 👋</b> — a programmer who ships games and builds things with AI.<br/>
-  <sub>写代码的人，正在做小游戏、iOS App，也在练 AI Agent</sub>
+  <a href="YOUR_GAME_LINK">🏍️ Play 撒野摩托</a> ·
+  <a href="https://x.com/YOUR_X_HANDLE">X</a> ·
+  <a href="mailto:YOUR_EMAIL">Email</a>
 </p>
-
-<p align="center">
-  <img src="./assets/quest.svg" width="100%" alt="Current quest: 撒野摩托 (live), iOS App (in progress), AI Agents (training)" />
-</p>
-
-<p align="center">
-  <img src="./assets/inventory.svg" width="100%" alt="Inventory: TypeScript, JavaScript, Cocos Creator, Swift, SwiftUI, Python, AI Agents, Git" />
-</p>
-
-<p align="center">
-  <img src="./assets/achievements.svg" width="100%" alt="Achievements" />
-</p>
-
-<p align="center">
-  <a href="https://x.com/yucihent"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://rider.yucihent.me/"><img src="https://img.shields.io/badge/撒野摩托-Play_Now-ffd166?style=for-the-badge&logoColor=1a1726" alt="Play 撒野摩托" /></a>
-</p>
-
-<p align="center"><sub>▶ GAME SAVED. Thanks for stopping by — see you on the next stage.</sub></p>
